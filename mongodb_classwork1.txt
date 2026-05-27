@@ -435,6 +435,7 @@ ReferenceError: name is not defined
 db.patients.find({_id:0},{name:1},{email:1})
 db.patients.find({_id:0},{name:1},{email:1})
 db.patients.find({ },{name:1},{email:1})
+db.patients.find({},{name:1,city:1,_id:0})
 {
   _id: ObjectId('6a16681d022ba6b6bfcbd0e2'),
   name: 'rohit'
